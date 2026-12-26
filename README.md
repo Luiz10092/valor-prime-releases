@@ -1,9 +1,32 @@
-# Valor Prime — downloads
+# Valor Prime
 
-Este repositório guarda só os arquivos de instalação do **Valor Prime** (painel de quatro contas de Valor Idle com análise de farm). O código-fonte fica em um repositório privado.
+Painel para acompanhar até quatro contas de **Valor Idle** numa janela só: exp/h e ouro/h medidos de verdade, quanto tempo falta para cada herói chegar ao nível que você quer, planejador de food e comparação de mapas.
 
-**Baixar:** abra a [release mais recente](../../releases/latest) e baixe o `Valor.Prime.exe`.
+É um projeto de jogador, sem ligação com a equipe do Valor Idle.
 
-O app se atualiza sozinho a partir daqui: quando sai uma versão nova, ele baixa o arquivo, confere o SHA-256 informado pelo GitHub e reinicia.
+## Como instalar
 
-**O app só lê o jogo**, a não ser que você ligue a subida automática (desligada por padrão): aí ele troca de fase pelos botões do mapa. Não altera o script do jogo nem o save. Os termos do jogo proíbem robôs: ligar é por sua conta e risco.
+1. Baixe o [**Valor.Prime.exe**](../../releases/latest/download/Valor.Prime.exe) (Windows 64 bits). Baixe sempre por aqui.
+2. Coloque o arquivo numa pasta sua, como Documentos, e abra. Não precisa instalar.
+3. Se aparecer "O Windows protegeu o computador", é porque o app não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**.
+4. Entre em cada conta pelas abas **Conta 1** a **Conta 4**, com o login normal do jogo.
+
+Entrar numa conta aqui pode derrubar a sessão dela em outro lugar: use cada conta em um lugar só.
+
+## Quanto tempo falta para o nível
+
+1. Deixe a conta farmando uns 10 minutos, para o app medir seu exp/h.
+2. No Painel, clique em **Análise** na conta.
+3. Digite o nível alvo: a tabela mostra a exp que falta e o tempo estimado de cada herói da equipe.
+
+## Atualizações
+
+O app procura versão nova sozinho, baixa daqui, confere o arquivo (SHA-256) e reinicia com aviso.
+
+## Privacidade
+
+- O app só lê o jogo: não clica em nada, não automatiza e não altera o save.
+- Não tem servidor e não envia seus dados a ninguém. Ele só acessa o jogo, o login do jogo (Google/Firebase) e o GitHub, para atualizar.
+- O login é feito na página do próprio jogo. O app não lê nem guarda sua senha.
+- Logins e medições ficam só no seu PC, em `%APPDATA%\Valor Prime`. **Nunca envie essa pasta a ninguém**: quem tiver os arquivos pode conseguir entrar nas suas contas.
+- Para sair de uma conta e apagar o login dela do app, use **Remover** no menu da conta.

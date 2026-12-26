@@ -15,8 +15,8 @@ Entrar numa conta aqui pode derrubar a sessão dela em outro lugar: use cada con
 
 ## Quanto tempo falta para o nível
 
-1. Deixe a conta farmando uns 10 minutos, para o app medir seu exp/h.
-2. No Painel, clique em **Análise** na conta.
+1. Deixe a conta farmando uns 15 minutos, para o app medir seu exp/h. Antes disso ele mostra o medidor do próprio jogo.
+2. Clique em **Análise**, no topo da janela, e escolha a conta na barra que fica fixa.
 3. Digite o nível alvo: a tabela mostra a exp que falta e o tempo estimado de cada herói da equipe.
 
 ## Atualizações
